@@ -1,0 +1,1 @@
+{"description":"Bot kiem tra trang web, bao trang thai qua JSON va trang cong khai","engines":{"node":">=18"},"main":"server.js","name":"altare-bot-kiem-tra-web","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
